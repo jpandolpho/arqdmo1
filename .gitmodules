@@ -1,0 +1,6 @@
+[submodule "arqdmo1_introKotlin_oop"]
+	path = arqdmo1_introKotlin_oop
+	url = https://github.com/jpandolpho/arqdmo1_introKotlin_oop
+[submodule "arqdmo1_conversor_monterario"]
+	path = arqdmo1_conversor_monterario
+	url = https://github.com/jpandolpho/arqdmo1_conversor_monterario

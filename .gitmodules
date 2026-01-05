@@ -4,3 +4,48 @@
 [submodule "arqdmo1_conversor_monterario"]
 	path = arqdmo1_conversor_monterario
 	url = https://github.com/jpandolpho/arqdmo1_conversor_monterario
+[submodule "arqdmo1_qual_combustivel"]
+	path = arqdmo1_qual_combustivel
+	url = https://github.com/jpandolpho/arqdmo1_qual_combustivel
+[submodule "arqdmo1_conversor_temperatura"]
+	path = arqdmo1_conversor_temperatura
+	url = https://github.com/jpandolpho/arqdmo1_conversor_temperatura
+[submodule "arqdmo1_listaEstados"]
+	path = arqdmo1_listaEstados
+	url = https://github.com/jpandolpho/arqdmo1_listaEstados
+[submodule "arqdmo1_listaPostoCombustivel"]
+	path = arqdmo1_listaPostoCombustivel
+	url = https://github.com/jpandolpho/arqdmo1_listaPostoCombustivel
+[submodule "arqdmo1_sorteador"]
+	path = arqdmo1_sorteador
+	url = https://github.com/jpandolpho/arqdmo1_sorteador
+[submodule "arqdmo1_conversor_temperatura_constraint"]
+	path = arqdmo1_conversor_temperatura_constraint
+	url = https://github.com/jpandolpho/arqdmo1_conversor_temperatura_constraint
+[submodule "arqdmo1_lista_contatos"]
+	path = arqdmo1_lista_contatos
+	url = https://github.com/jpandolpho/arqdmo1_lista_contatos
+[submodule "arqdmo1_gerenciador_tarefas_mvvm"]
+	path = arqdmo1_gerenciador_tarefas_mvvm
+	url = https://github.com/jpandolpho/arqdmo1_gerenciador_tarefas_mvvm
+[submodule "arqdmo1_jokenpo"]
+	path = arqdmo1_jokenpo
+	url = https://github.com/jpandolpho/arqdmo1_jokenpo
+[submodule "arqdmo1_sites_favoritos"]
+	path = arqdmo1_sites_favoritos
+	url = https://github.com/jpandolpho/arqdmo1_sites_favoritos
+[submodule "arqdmo1_exercicioAv1"]
+	path = arqdmo1_exercicioAv1
+	url = https://github.com/jpandolpho/arqdmo1_exercicioAv1
+[submodule "arqdmo1_login_datastore"]
+	path = arqdmo1_login_datastore
+	url = https://github.com/jpandolpho/arqdmo1_login_datastore
+[submodule "arqdmo1_exemplo_sqlite"]
+	path = arqdmo1_exemplo_sqlite
+	url = https://github.com/jpandolpho/arqdmo1_exemplo_sqlite
+[submodule "arqdmo1_exAvaliativo2"]
+	path = arqdmo1_exAvaliativo2
+	url = https://github.com/jpandolpho/arqdmo1_exAvaliativo2
+[submodule "TrabalhoFinal-"]
+	path = TrabalhoFinal-
+	url = https://github.com/Felipe147-0/TrabalhoFinal-
